@@ -1,1 +1,1 @@
-Welcome to the RailspotFE wiki!
+![Inicio](https://user-images.githubusercontent.com/49073376/89956376-4c7c3b00-dbf2-11ea-922a-598c11d606e6.png)
