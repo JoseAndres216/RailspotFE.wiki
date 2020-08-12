@@ -6,4 +6,4 @@ Asimismo cada uno de estos componentes cuenta con una estructura individual basa
 
 ![ConsultTickets js](https://user-images.githubusercontent.com/49073376/89972083-2a96ae80-dc1a-11ea-876f-118310ea1d5f.png)
 
-Esto see implementó de esta forma basados en el principio "divide y vencerás", ya que al dividir un componente principal en subcomponentes se puede diseñar cada uno por aparte y resulta en una mejor orgranización del proyecto.
+Esto se implementó de esta forma con base en el principio "divide y vencerás", ya que al dividir un componente principal en subcomponentes se puede diseñar cada uno por aparte y resulta en una mejor orgranización para el proyecto.
