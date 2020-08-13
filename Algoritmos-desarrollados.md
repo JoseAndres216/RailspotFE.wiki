@@ -4,7 +4,7 @@ Para el diseño visual de la página se optó por desarrollar cada una de las se
 
 ![App](https://user-images.githubusercontent.com/49073376/90192971-3fda1d00-dd81-11ea-92ac-f061c95276cf.png)
 
-Sin embargo, algunos de estos componentes se despliegan en un "efecto acordeon", ya que un subcomponente es capaz de desplegar otros subcomponentes basandose en cambios de estado.
+Sin embargo, algunos de estos componentes se despliegan en un "efecto acordeón", ya que un subcomponente es capaz de desplegar otros subcomponentes basandose en cambios de estado (atributo "show" de la clase).
 Asimismo cada uno de estos componentes cuenta con una estructura individual basada en el uso de botones (buttons), pickers (selects) y campos de texto (textFields), que facilitan la interacción con el usuario, el siguiente código representa la estructura de la clase AdminLogin.js, como ejemplificación de la estructura que posee cada subcomponente y del despliegue de otros subcomponentes a partir de un subcomponente base:
 
 ![AdminLogin](https://user-images.githubusercontent.com/49073376/90192850-01dcf900-dd81-11ea-9f2c-2c276848e595.png)
