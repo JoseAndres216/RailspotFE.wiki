@@ -1,8 +1,7 @@
 ### Componentes
 Para el diseño visual de la página se optó por desarrollar cada una de las secciones como un subcomponente individual, donde cada subcomponente posee aua respectivos inputs en forma de objetos de Material UI, que corresponden a los objetos que se muestran visualmente en la página web. De este modo es posible ver que la clase App.js posee unicamente la instanciación de los diferentes subcomponentes, por lo que es posible ver la estructura base que tine la pagina web unicamente analizando el contenido de dicha clase:
 
-
-![App](https://user-images.githubusercontent.com/49073376/90192971-3fda1d00-dd81-11ea-92ac-f061c95276cf.png)
+![App](https://user-images.githubusercontent.com/49073376/90193115-83cd2200-dd81-11ea-8e71-d7985e162015.png)
 
 Sin embargo, algunos de estos componentes se despliegan en un "efecto acordeón", ya que un subcomponente es capaz de desplegar otros subcomponentes basandose en cambios de estado (atributo "show" de la clase).
 Asimismo cada uno de estos componentes cuenta con una estructura individual basada en el uso de botones (buttons), pickers (selects) y campos de texto (textFields), que facilitan la interacción con el usuario, el siguiente código representa la estructura de la clase AdminLogin.js, como ejemplificación de la estructura que posee cada subcomponente y del despliegue de otros subcomponentes a partir de un subcomponente base:
